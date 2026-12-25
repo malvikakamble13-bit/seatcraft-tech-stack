@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SeatCraft technology stack and development documentation.">
+  <meta name="theme-color" content="#090b18">
+  <title>SeatCraft | Technology Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grid-overlay"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="SeatCraft home">
+      <span class="brand-mark">S</span><span>SEATCRAFT</span><span class="brand-tag">DOCUMENTATION</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#stack">Tech stack</a><a href="#architecture">Architecture</a><a href="#security">Security</a>
+    </nav>
+    <a class="top-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> STAGE 01 / TECHNICAL DOCUMENTATION</div>
+        <h1>Smart seating.<br><span class="gradient-text">Simplified.</span></h1>
+        <p class="hero-lead">The technology behind SeatCraft — a lightweight, browser-based examination seating optimizer built to make classroom allocation clearer, faster and more organized.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#stack">Explore the stack <span>↓</span></a>
+          <a class="button button-quiet" href="#architecture">View architecture <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>CLIENT-SIDE WEB APP</span><i></i><span>NO BACKEND SERVER</span><i></i><span>STATIC HOSTING</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract animated seat grid illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-glow"></div>
+        <div class="seat-board">
+          <div class="board-top"><span>CLASSROOM / A-01</span><span class="live-label">● LIVE LAYOUT</span></div>
+          <div class="seat-grid" id="seatGrid" aria-hidden="true"></div>
+          <div class="board-bottom"><span>SEAT ALLOCATION ENGINE</span><span>OPTIMIZED</span></div>
+        </div>
+        <div class="float-chip chip-one"><span class="chip-icon">✦</span> Smart allocation</div>
+        <div class="float-chip chip-two"><span class="chip-icon">⌘</span> Local-first data</div>
+        <div class="float-chip chip-three"><span class="chip-icon">↗</span> Ready to deploy</div>
+      </div>
+    </section>
+
+    <section class="intro-strip section-wrap">
+      <div><span class="strip-number">01</span><div><strong>Purpose-built stack</strong><p>Every technology has a clear role.</p></div></div>
+      <div><span class="strip-number">02</span><div><strong>Local-first approach</strong><p>Application data stays in the browser.</p></div></div>
+      <div><span class="strip-number">03</span><div><strong>Simple deployment</strong><p>Publish as a static website.</p></div></div>
+    </section>
+
+    <section class="content-section section-wrap" id="stack">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TOOLKIT</div><h2>Technology <span class="gradient-text">stack</span></h2></div>
+        <p>A focused set of web technologies chosen to build, store and present seating information without a backend server or server-side database.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter technologies">
+        <button class="filter-chip active" data-filter="all">All technologies</button>
+        <button class="filter-chip" data-filter="frontend">Frontend</button>
+        <button class="filter-chip" data-filter="data">Data & storage</button>
+        <button class="filter-chip" data-filter="tools">Tools & hosting</button>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card" data-category="frontend"><div class="card-top"><span class="tech-icon html-icon">5</span><span class="card-index">01 / UI</span></div><h3>HTML5</h3><p>Builds the structure of the application, including forms, tables, navigation and interface elements.</p><button class="learn-more" data-title="HTML5" data-detail="HTML5 provides the semantic structure of SeatCraft: pages, forms for roster input, tables, navigation and accessible interface elements.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="frontend"><div class="card-top"><span class="tech-icon css-icon">✳</span><span class="card-index">02 / DESIGN</span></div><h3>CSS3</h3><p>Controls visual styling, responsive layouts, transitions and the classroom seating display.</p><button class="learn-more" data-title="CSS3" data-detail="CSS3 styles the interface and supports responsive layouts. CSS Grid can represent classroom rows, columns and seat positions visually.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="frontend"><div class="card-top"><span class="tech-icon js-icon">JS</span><span class="card-index">03 / LOGIC</span></div><h3>JavaScript</h3><p>Handles validation, roster processing, seat allocation and optimization logic.</p><button class="learn-more" data-title="JavaScript" data-detail="JavaScript powers the application logic: validating inputs, processing student rosters, applying seating rules, calculating penalties and updating the interface.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="data"><div class="card-top"><span class="tech-icon db-icon">◫</span><span class="card-index">04 / STORAGE</span></div><h3>IndexedDB</h3><p>Stores structured application data locally within the user's browser.</p><button class="learn-more" data-title="IndexedDB" data-detail="IndexedDB is a browser storage API for structured data such as student records, room layouts and allocation results. It is client-side storage, not a server-side database. Browser data can still be cleared or lost, so export and restore backups are important.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="data"><div class="card-top"><span class="tech-icon csv-icon">CSV</span><span class="card-index">05 / IMPORT</span></div><h3>CSV</h3><p>Supports importing student rosters and exporting tabular information.</p><button class="learn-more" data-title="CSV files" data-detail="CSV is a simple tabular file format. SeatCraft can use it to import student roster details and export records in a spreadsheet-friendly format.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="data"><div class="card-top"><span class="tech-icon json-icon">{ }</span><span class="card-index">06 / CONFIG</span></div><h3>JSON</h3><p>Represents room configurations, seating rules and backup data.</p><button class="learn-more" data-title="JSON files" data-detail="JSON provides a structured, readable format for room configurations, seating rules and backup or restore files.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="tools"><div class="card-top"><span class="tech-icon code-icon">⌘</span><span class="card-index">07 / DEV</span></div><h3>Visual Studio Code</h3><p>Development environment used to write, organize and maintain project files.</p><button class="learn-more" data-title="Visual Studio Code" data-detail="Visual Studio Code is the code editor used to develop and maintain the HTML, CSS and JavaScript files.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="tools"><div class="card-top"><span class="tech-icon git-icon">⑂</span><span class="card-index">08 / VERSION</span></div><h3>GitHub</h3><p>Hosts the source-code repository and tracks project changes.</p><button class="learn-more" data-title="GitHub" data-detail="GitHub stores the project source code and supports version control so changes can be tracked over time. Do not commit real student records or private backups to a public repository.">Explore role <span>↗</span></button></article>
+        <article class="tech-card" data-category="tools"><div class="card-top"><span class="tech-icon pages-icon">↗</span><span class="card-index">09 / DEPLOY</span></div><h3>GitHub Pages</h3><p>Publishes the static website and makes it accessible through HTTPS.</p><button class="learn-more" data-title="GitHub Pages" data-detail="GitHub Pages can host the static HTML, CSS and JavaScript website. HTTPS protects data in transit; it does not automatically encrypt information stored locally in the browser.">Explore role <span>↗</span></button></article>
+      </div>
+    </section>
+
+    <section class="content-section architecture-section section-wrap" id="architecture">
+      <div class="section-heading">
+        <div><div class="eyebrow">HOW IT FITS TOGETHER</div><h2>System <span class="gradient-text">architecture</span></h2></div>
+        <p>Select a stage to see what happens inside the client-side application.</p>
+      </div>
+      <div class="architecture-panel">
+        <div class="architecture-flow">
+          <button class="flow-node selected" data-stage="interface"><span class="flow-symbol">▤</span><span><b>Frontend interface</b><small>HTML · CSS · JavaScript</small></span><span class="node-arrow">→</span></button>
+          <button class="flow-node" data-stage="engine"><span class="flow-symbol">✧</span><span><b>Seating engine</b><small>Rules · allocation · scoring</small></span><span class="node-arrow">→</span></button>
+          <button class="flow-node" data-stage="storage"><span class="flow-symbol">◫</span><span><b>Local data layer</b><small>IndexedDB · CSV · JSON</small></span><span class="node-arrow">→</span></button>
+          <button class="flow-node" data-stage="output"><span class="flow-symbol">▧</span><span><b>Results & reports</b><small>Charts · lookup · export</small></span></button>
+        </div>
+        <div class="stage-detail" aria-live="polite">
+          <div class="detail-kicker" id="detailKicker">STAGE 01 / USER INTERFACE</div>
+          <h3 id="detailTitle">A clear workspace for the administrator.</h3>
+          <p id="detailText">The administrator works with the application through browser pages, forms and visual classroom layouts.</p>
+          <div class="detail-tags" id="detailTags"><span>Roster forms</span><span>Room editor</span><span>Responsive UI</span></div>
+        </div>
+      </div>
+      <div class="architecture-note"><span>ⓘ</span><p><strong>Architecture note:</strong> SeatCraft is designed as a client-side application. GitHub Pages delivers the static website; it is not an application backend. No backend server or server-side database is included in this design.</p></div>
+    </section>
+
+    <section class="content-section split-section section-wrap" id="storage">
+      <div class="split-copy"><div class="eyebrow">DATA MANAGEMENT</div><h2>Local-first.<br><span class="gradient-text">File-friendly.</span></h2><p>SeatCraft uses browser storage and portable file formats to keep the workflow simple. Administrators can work with roster files and room configuration data without connecting to a backend database.</p>
+        <ul class="check-list"><li><span>✓</span> Student roster import and export with CSV</li><li><span>✓</span> Room layouts and rules represented as JSON</li><li><span>✓</span> Structured browser storage using IndexedDB</li><li><span>✓</span> Export and restore workflow for backups</li></ul>
+      </div>
+      <div class="data-visual">
+        <div class="data-window"><div class="window-bar"><i></i><i></i><i></i><span>SEATCRAFT / LOCAL DATA</span></div>
+          <div class="data-row"><span class="file-badge csv">CSV</span><div><b>student-roster.csv</b><small>Student records · Import / Export</small></div><span class="file-status">READY</span></div>
+          <div class="data-row"><span class="file-badge json">JSON</span><div><b>room-layout.json</b><small>Room configuration · Rules</small></div><span class="file-status">READY</span></div>
+          <div class="data-row"><span class="file-badge db">DB</span><div><b>Browser IndexedDB</b><small>Structured local application data</small></div><span class="file-status">LOCAL</span></div>
+          <div class="storage-meter"><div><span>LOCAL DATA LAYER</span><span>CLIENT-SIDE</span></div><div class="meter-track"><i></i></div></div>
+        </div>
+        <div class="sparkle sparkle-a">✦</div><div class="sparkle sparkle-b">✧</div>
+      </div>
+    </section>
+
+    <section class="content-section security-section section-wrap" id="security">
+      <div class="section-heading"><div><div class="eyebrow">RESPONSIBLE DATA HANDLING</div><h2>Security & <span class="gradient-text">privacy</span></h2></div><p>Security is considered across hosting, browser storage and file handling.</p></div>
+      <div class="security-grid">
+        <article><span class="security-icon">⌁</span><h3>HTTPS delivery</h3><p>HTTPS protects information while it travels between the browser and the hosted website.</p></article>
+        <article><span class="security-icon">▣</span><h3>Local storage awareness</h3><p>IndexedDB is not automatically encrypted. Keep the device and browser profile protected.</p></article>
+        <article><span class="security-icon">⇧</span><h3>Safe backups</h3><p>Handle CSV and JSON exports carefully. Avoid placing real student records in a public repository.</p></article>
+        <article><span class="security-icon">⟲</span><h3>Restore planning</h3><p>Browser data can be cleared or lost. Provide export and restore options for important information.</p></article>
+      </div>
+      <div class="scope-banner"><div><span class="eyebrow">PROJECT SCOPE</span><h3>Lightweight by design.</h3><p>No backend server. No server-side database. The application runs in the browser and uses local data storage and files.</p></div><span class="scope-stamp">CLIENT<br> SIDE<br> ONLY</span></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SEATCRAFT</span></a><span>Technology Stack · Stage 01</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal" id="techModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card"><button class="modal-close" data-close aria-label="Close dialog">×</button><div class="eyebrow">TECHNOLOGY DETAILS</div><h2 id="modalTitle">Technology</h2><p id="modalText"></p><button class="button button-primary modal-done" data-close>Got it</button></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
